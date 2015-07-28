@@ -3,6 +3,8 @@ Profiler allows you to know processing time and memory usage from this mod.
 
 ## How to use it
 
+You must have Forge Creeper Heal installed on your client to use it In Game.
+
 ### Command
 
 /(forgecreeperheal|fch) profiler (enable|disable) [dimensionID] [all] [force]
