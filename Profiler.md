@@ -3,7 +3,7 @@ Profiler allows you to know processing time and memory usage from this mod.
 
 ## How to use it
 
-You must have Forge Creeper Heal installed client side to use it in game.
+If you don't have Forge Creeper Heal installed client side, profiling info display as a chat message.
 
 ### Command
 
