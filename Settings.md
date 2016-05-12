@@ -6,9 +6,9 @@ This is JSON so you have to know how write JSON correctly to cusomize settings. 
 Setting | Default value | Description
 ------- | ------------- | -----------
 minTickStart | 6000 | Minimum ticks before starting heal (*)
-maxTickStart | 12000 | Maximum ticks before starting heal
-minTick | 0 | Minimum ticks between each heal
-maxTick | 200 | Maximum ticks between each heal
+maxTickStart | 12000 | Maximum ticks before starting heal (*)
+minTick | 0 | Minimum ticks between each heal (*)
+maxTick | 200 | Maximum ticks between each heal (*)
 
 (*) = Only affect new explosions
 
