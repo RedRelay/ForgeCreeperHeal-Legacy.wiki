@@ -4,7 +4,7 @@
 
 ## Healing :
 
-* /fch heal [me|&lt;dimension id&gt;|all] :
+* /fch heal all [me|&lt;dimension id&gt;] :
     * me : Heal all handled explosion in your current world
     * &lt;dimension id&gt; : Heal all handled explosion in the specified dimension
-    * all : Heal all handled explosion in every world
+    * &lt;No parameters&gt; : Heal all handled explosion in every world
