@@ -1,5 +1,5 @@
 Config file is in your game directory /config as forgecreeperheal.cfg .
-This is JSON so you have to know how write JSON correctly to cusomize settings. See https://wikipedia.org/wiki/JSON .
+This is JSON so you have to know how write JSON correctly to customize settings. See https://wikipedia.org/wiki/JSON .
 
 # healing time
 
