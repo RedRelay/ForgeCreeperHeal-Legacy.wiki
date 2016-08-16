@@ -1,16 +1,16 @@
 Config file is in your game directory /config as forgecreeperheal.cfg .
 This is JSON so you have to know how write JSON correctly to customize settings. See https://wikipedia.org/wiki/JSON .
 
+IMPOTANT : Settings only affect new explosions
+
 # healing time
 
 Setting | Default value | Description
 ------- | ------------- | -----------
-minTickStart | 6000 | Minimum ticks before starting heal (*)
-maxTickStart | 12000 | Maximum ticks before starting heal (*)
-minTick | 0 | Minimum ticks between each heal (*)
-maxTick | 200 | Maximum ticks between each heal (*)
-
-(*) = Only affect new explosions
+minTickStart | 6000 | Minimum ticks before starting heal
+maxTickStart | 12000 | Maximum ticks before starting heal
+minTick | 0 | Minimum ticks between each heal
+maxTick | 200 | Maximum ticks between each heal
 
 Default Minecraft World tick rate is 20 ticks per second.
 * 1 tick = 0.05 s
@@ -30,19 +30,17 @@ dropIfCollision | true | If "overrideBlock" then the replacement block is droppe
 
 Setting | Default value | Description
 ------- | ------------- | -----------
-dropItems | false | Drops all items from a container when it blows up, else items are restored with the container when healed (*)
+dropItems | false | Drops all items from a container when it blows up, else items are restored with the container when healed
 
-(*) = Only affect new explosions
 
 # filters
 
 Setting | Default value | Description
 ------- | ------------- | -----------
 removeException | [minecraft:tnt] | These blocks will be not removed after a handled explosion and will be affected by the explosion
-healException | [minecraft:tnt] | These blocks will be not healed (*)
+healException | [minecraft:tnt] | These blocks will be not healed
 sourceException | [] | Forge Creeper Heal does not handle explosion triggered by entity from these entities
 
-(*) = Only affect new explosions
 
 About « removeException » :
 While explosion, Forge Creeper Heal removes all affected blocks not contained in this list. Removed blocks don't take explosion effect, so no items droped for basic blocks and for TNT its doesn't activate. So if you remove TNT from this list you will not have chain reaction anymore. 
