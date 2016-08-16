@@ -12,6 +12,12 @@ maxTick | 200 | Maximum ticks between each heal (*)
 
 (*) = Only affect new explosions
 
+Default Minecraft World tick rate is 20 ticks per second.
+1 tick = 0.05 s
+200 ticks = 10 s
+6000 ticks = 300 s = 5 m = 1/2 minecraft day
+12000 ticks = 600 s = 10 m = 1 minecraft day
+
 # override
 
 Setting | Default value | Description
